@@ -103,4 +103,7 @@ void vendor_load_properties()
     
     property_override("ro.build.description", "xiaomi/platina/platina:10/QKQ1.190910.002/V12.0.3.0.QDTMIXM:user/release-keys");
     property_override_dual("ro.build.fingerprint", "ro.vendor.build.fingerprint", "xiaomi/platina/platina:10/QKQ1.190910.002/V12.0.3.0.QDTMIXM:user/release-keys");
+
+    // Misc
+    property_override("ro.apex.updatable", "false");
 }

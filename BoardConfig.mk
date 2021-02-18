@@ -9,6 +9,9 @@ DEVICE_PATH := device/xiaomi/platina
 # ANT+
 BOARD_ANT_WIRELESS_DEVICE := "qualcomm-hidl"
 
+# APEX
+OVERRIDE_TARGET_FLATTEN_APEX := true
+
 # Audio
 BOARD_USES_ALSA_AUDIO := true
 USE_CUSTOM_AUDIO_POLICY := 0
