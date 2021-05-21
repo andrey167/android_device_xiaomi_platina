@@ -24,4 +24,10 @@
     <!-- Enable Bluetooth by default -->
     <bool name="def_bluetooth_on">true</bool>
 
+    <!-- Default for Settings.Global.DEVICE_NAME $1=MANUFACTURER $2=MODEL-->
+    <string translatable="false" name="def_device_name">Xiaomi MI 8 Lite</string>
+
+    <!-- Default for Settings.Global.DEVICE_NAME $1=MODEL-->
+    <string translatable="false" name="def_device_name_simple">MI 8 Lite</string>
+
 </resources>
