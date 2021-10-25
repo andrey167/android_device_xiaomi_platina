@@ -143,6 +143,7 @@ ro.vendor.qti.va_aosp.support=1
 # Graphics
 debug.cpurend.vsync=true
 debug.sf.disable_backpressure=0
+debug.sf.enable_gl_backpressure=1
 ro.hardware.egl=adreno
 ro.hardware.vulkan=adreno
 
