@@ -308,3 +308,6 @@ service boot_dmesg /system/bin/sh -c "dmesg -w > /cache/boot_dmesg.txt"
 on property:sys.boot_completed=1
 # Enable EAS
     write /proc/sys/kernel/sched_energy_aware 1
+
+# Stop bootanimation
+    stop bootanim
