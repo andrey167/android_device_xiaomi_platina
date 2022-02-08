@@ -23,7 +23,7 @@ $(call inherit-product-if-exists, vendor/xiaomi/anx-camera/anx-camera.mk)
 
 # Audio
 PRODUCT_PACKAGES += \
-    android.hardware.audio@7.0-impl:32 \
+    android.hardware.audio@7.1-impl:32 \
     android.hardware.audio.effect@7.0-impl:32 \
     android.hardware.audio.service \
     audio.primary.sdm660 \
