@@ -262,6 +262,10 @@ PRODUCT_COPY_FILES += \
 # MIUI Camera
 $(call inherit-product-if-exists, vendor/xiaomi/MiuiCamera/config.mk)
 
+# Mlipay
+PRODUCT_PACKAGES += \
+    vendor.xiaomi.hardware.mlipay@1.1.vendor
+
 # Network
 PRODUCT_PACKAGES += \
     android.hardware.neuralnetworks@1.3 \
