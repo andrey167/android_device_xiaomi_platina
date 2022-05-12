@@ -24,6 +24,7 @@ sys.fflag.override.settings_enable_monitor_phantom_procs=false
 
 # Rendering
 renderthread.skia.reduceopstasksplitting=true
+debug.hwui.skia_atrace_enabled=false
 
 # Shutdown
 ro.build.shutdown_timeout=2
