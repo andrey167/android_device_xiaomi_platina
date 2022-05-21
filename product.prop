@@ -19,5 +19,8 @@ ro.config.low_ram=false
 ro.lmk.log_stats=false
 ro.lmk.use_psi=false
 
+# Phantom process monitoring
+sys.fflag.override.settings_enable_monitor_phantom_procs=false
+
 # Shutdown
 ro.build.shutdown_timeout=2
