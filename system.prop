@@ -7,6 +7,12 @@ persist.sys.sf.disable_blurs=1
 # CNE
 persist.vendor.cne.feature=1
 
+# Iorapd
+ro.iorapd.enable=false
+iorapd.perfetto.enable=false
+iorapd.readahead.enable=false
+persist.device_config.runtime_native_boot.iorap_readahead_enable=false
+
 # Media
 ro.media.recorder-max-base-layer-fps=60
 
