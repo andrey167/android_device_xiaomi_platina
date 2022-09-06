@@ -98,6 +98,9 @@ function blob_fixup() {
             "${PATCHELF}" --remove-needed vendor.xiaomi.hardware.mtdservice@1.0.so "${2}"
             sed -i "s|/system/etc/firmware|/vendor/firmware\x0\x0\x0\x0|g" "${2}"
             ;;
+        vendor/lib/libMiCameraHal.so)
+            "${PATCHELF}" --add-needed "libpiex-v29.so" "${2}"
+            ;;
     esac
 }
 
