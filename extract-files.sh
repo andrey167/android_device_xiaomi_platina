@@ -6,11 +6,20 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
+if [ "${BASH_SOURCE[0]}" != "${0}" ]; then
+    return
+fi
+
+set -e
+
 # Required!
 export DEVICE=platina
+export DEVICE_COMMON=sdm660-common
 export VENDOR=xiaomi
 
 export DEVICE_BRINGUP_YEAR=2020
+
+"./../../${VENDOR}/${DEVICE_COMMON}/extract-files.sh" "$@"
 
 set -e
 
