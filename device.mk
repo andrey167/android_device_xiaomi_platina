@@ -79,6 +79,8 @@ PRODUCT_PACKAGES += \
 
 # Camera
 PRODUCT_PACKAGES += \
+    libMegviiFacepp-0.5.2 \
+    libmegface \
     GCamGOPrebuilt
 
 PRODUCT_PACKAGES += \
