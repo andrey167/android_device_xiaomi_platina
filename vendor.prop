@@ -135,8 +135,8 @@ vendor.gralloc.disable_ubwc=0
 vendor.gralloc.enable_fb_ubwc=1
 
 # Fling velocities
-ro.max.fling_velocity=20000
-ro.min.fling_velocity=140
+ro.max.fling_velocity=21000
+ro.min.fling_velocity=70
 
 # FRP
 ro.frp.pst=/dev/block/bootdevice/by-name/frp
