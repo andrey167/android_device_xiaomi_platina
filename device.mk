@@ -81,7 +81,7 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     libMegviiFacepp-0.5.2 \
     libmegface \
-    GCamGOPrebuilt
+    Aperture
 
 PRODUCT_PACKAGES += \
     android.hardware.camera.device@3.5:64 \
