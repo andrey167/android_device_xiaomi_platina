@@ -83,10 +83,6 @@ vendor.audio.adm.buffering.ms=6
 vendor.qcom.bluetooth.soc=cherokee
 bluetooth.device.default_name=MI 8 Lite
 
-# Blur
-ro.sf.blurs_are_expensive=1
-ro.surface_flinger.supports_background_blur=1
-
 # Camera
 persist.vendor.bokeh.switch.lux=290
 persist.vendor.camera.HAL3.enabled=1
