@@ -11,6 +11,9 @@ persist.sys.fuse.passthrough.enable=true
 # Gboard
 ro.com.google.ime.kb_pad_port_b=1
 
+# IMS
+ro.telephony.block_binder_thread_on_incoming_calls=false
+
 # LMKD options
 ro.config.low_ram=false
 ro.lmk.log_stats=false
