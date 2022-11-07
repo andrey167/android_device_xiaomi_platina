@@ -216,6 +216,36 @@ ro.vendor.sensors.sta_detect=true
 ro.soc.manufacturer=QTI
 ro.soc.model=SDM660
 
+ifeq ($(TARGET_BUILD_VARIANT),user)
+# Suppress several logspams on user builds
+persist.log.tag.Binder=S
+persist.log.tag.BoundBrokerSvc=S
+persist.log.tag.bqjr=S
+persist.log.tag.bqnr=S
+persist.log.tag.ConfiguratorPhenotypeUt=S
+persist.log.tag.ConstraintSet=S
+persist.log.tag.Diag_Lib=S
+persist.log.tag.ExperimentPackageManage=S
+persist.log.tag.GoogleInputMethodService=S
+persist.log.tag.MediaDataManager=S
+persist.log.tag.NetlinkSocket=S
+persist.log.tag.NetworkScheduler=S
+persist.log.tag.OMXNodeInstance=S
+persist.log.tag.PhenotypeConfigurationU=S
+persist.log.tag.PhenotypeFlagCommitter=S
+persist.log.tag.ProcStatsManager=S
+persist.log.tag.QC-time-services=S
+persist.log.tag.RefreshRateConfigs=S
+persist.log.tag.Resources=S
+persist.log.tag.ResourcesCompat=S
+persist.log.tag.SoLoader=S
+persist.log.tag.System=S
+persist.log.tag.TelephonyProvider=S
+persist.log.tag.Tethering=S
+persist.log.tag.WindowManager=S
+persist.log.tag.ziparchive=S
+endif
+
 # System
 persist.sys.binary_xml=false
 
