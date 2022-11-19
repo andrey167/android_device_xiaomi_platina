@@ -432,10 +432,6 @@ PRODUCT_PACKAGES += \
     ipacm \
     IPACM_cfg.xml
 
-# Thermal
-PRODUCT_PACKAGES += \
-    android.hardware.thermal@2.0-service.xiaomi_sdm660.qti
-
 # Trust
 PRODUCT_PACKAGES += \
     vendor.lineage.trust@1.0-service
