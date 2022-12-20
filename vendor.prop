@@ -140,7 +140,7 @@ ro.frp.pst=/dev/block/bootdevice/by-name/frp
 ro.vendor.qti.va_aosp.support=1
 
 # Graphics
-debug.cpurend.vsync=true
+debug.cpurend.vsync=false
 debug.sf.enable_gl_backpressure=1
 ro.hardware.egl=adreno
 ro.hardware.vulkan=adreno
