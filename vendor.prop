@@ -132,7 +132,6 @@ vendor.gralloc.disable_ubwc=0
 vendor.gralloc.enable_fb_ubwc=1
 vendor.display.disable_rotator_downscale=1
 vendor.display.disable_scaler=1
-debug.hwui.use_buffer_age=false
 debug.sf.recomputecrop=0
 
 # FRP
