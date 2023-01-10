@@ -5,10 +5,10 @@ vendor.bluetooth.soc=cherokee
 persist.vendor.cne.feature=1
 
 # Iorapd
-ro.iorapd.enable=false
 iorapd.perfetto.enable=false
 iorapd.readahead.enable=false
 persist.device_config.runtime_native_boot.iorap_readahead_enable=false
+ro.iorapd.enable=false
 
 # Media
 ro.media.recorder-max-base-layer-fps=60
@@ -17,10 +17,10 @@ ro.media.recorder-max-base-layer-fps=60
 ro.netflix.bsp_rev=Q660-13149-1
 
 # Power Saving
-power.saving.mode=1
 pm.sleep_mode=1
-ro.vold.umsdirtyratio=20
+power.saving.mode=1
 ro.ril.disable.power.collapse=0
+ro.vold.umsdirtyratio=20
 
 # Radio
 DEVICE_PROVISIONED=1
