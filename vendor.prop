@@ -82,6 +82,7 @@ vendor.audio.adm.buffering.ms=6
 
 # Bluetooth
 bluetooth.device.default_name=MI 8 Lite
+persist.vendor.bt.a2dp_offload_cap=sbc-aptx-aptxhd-aac
 vendor.qcom.bluetooth.soc=cherokee
 
 # Camera
