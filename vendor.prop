@@ -112,7 +112,7 @@ vidc.enc.dcvs.extra-buff-count=2
 dalvik.vm.dex2oat64.enabled=true
 
 # Display
-debug.hwui.renderer=skiagl
+debug.hwui.renderer=opengl
 debug.mdpcomp.logs=0
 debug.renderengine.backend=skiaglthreaded
 debug.sf.auto_latch_unsignaled=0
