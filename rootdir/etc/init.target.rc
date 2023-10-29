@@ -273,7 +273,6 @@ on property:init.svc.zygote=restarting
 on charger
     start qcom-post-boot
     start vendor.hvdcp_opti
-    setprop sys.usb.configfs 1
     start vendor.power_off_alarm
 
 # Enable charging LED indicator
