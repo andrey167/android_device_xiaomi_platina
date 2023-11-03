@@ -389,7 +389,8 @@ PRODUCT_PACKAGES += \
 # Ramdisk
 PRODUCT_PACKAGES += \
     fstab.qcom \
-    init.device.rc
+    init.device.rc \
+    logcat.rc
 
 # RIL
 PRODUCT_PACKAGES += \
