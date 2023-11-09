@@ -412,6 +412,11 @@ on property:sys.boot_completed=1
     #WDSP FW boot sysfs node used by STHAL
     chown media audio /sys/kernel/wdsp0/boot
     chown media audio /sys/kernel/wcd_cpe0/fw_name
+    
+    # ZRAM may use more memory than it saves if SLAB_STORE_USER
+    # debug option is enabled.
+    write /sys/kernel/slab/zs_handle/store_user 0
+    write /sys/kernel/slab/zspage/store_user 0
 
     # ZRAM setup
     write /proc/sys/vm/page-cluster 0
