@@ -115,6 +115,7 @@ vendor.video.disable.ubwc=1
 vidc.enc.dcvs.extra-buff-count=2
 
 # Display
+debug.sf.enable_gl_backpressure=0
 debug.renderengine.backend=skiaglthreaded
 debug.renderengine.blur_algorithm=kawase_darkmoon
 debug.sf.enable_transaction_tracing=false
