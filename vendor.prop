@@ -115,6 +115,7 @@ vendor.video.disable.ubwc=1
 vidc.enc.dcvs.extra-buff-count=2
 
 # Display
+debug.sf.enable_gl_backpressure=0
 debug.renderengine.backend=skiaglthreaded
 debug.sf.enable_transaction_tracing=false
 persist.sys.sf.color_mode=9
