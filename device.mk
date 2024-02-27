@@ -12,7 +12,7 @@ $(DEVICE_PATH)/configs/lm/AdaptLaunchFeature.xml:$(TARGET_COPY_OUT_VENDOR)/etc/l
 
 # ANT+
 PRODUCT_PACKAGES += \
-    AntHalService
+    AntHalService-Soong
 
 # ANX Camera
 $(call inherit-product-if-exists, vendor/xiaomi/anx-camera/anx-camera.mk)
