@@ -443,10 +443,6 @@ PRODUCT_PACKAGES += \
     ipacm \
     IPACM_cfg.xml
 
-# Trust
-PRODUCT_PACKAGES += \
-    vendor.lineage.trust@1.0-service
-
 # Tin
 PRODUCT_PACKAGES += \
     libtinyxml \
