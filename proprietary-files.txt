@@ -1082,6 +1082,7 @@ vendor/etc/init/netmgrd.rc|213d147cfcfe175aa4cdf1a345f3b148ea72982d
 
 # Radio - from nio_retcn - RRN31.Q3-1-11-6/f81cc
 vendor/lib64/deviceInfoServiceModule.so|c7d4021528f3a43320d0f109a9ed5f765a6a92a2
+vendor/lib64/libril-qc-logger.so|2cb2bdeed66f69753cca01bc66a1deb3ed51a2a9
 
 # Radio - IMS - from jasmine
 -product/app/imssettings/imssettings.apk:system_ext/app/imssettings/imssettings.apk|a1cc6f2e1ab37fb24dadad5d3b45c425e72c1e4a
