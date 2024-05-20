@@ -8,6 +8,9 @@ persist.sysui.disableBlur=true
 ro.charger.disable_init_blank=true
 ro.charger.enable_suspend=true
 
+# Cutout
+ro.support_hide_display_cutout=true
+
 # FUSE passthrough
 persist.sys.fuse.passthrough.enable=true
 

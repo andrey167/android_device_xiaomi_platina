@@ -302,7 +302,8 @@ DEVICE_PACKAGE_OVERLAYS += \
     $(DEVICE_PATH)/overlay-lineage
 
 PRODUCT_PACKAGES += \
-    NotchBarKiller
+    AvoidAppsInCutoutOverlay \
+    NoCutoutOverlay
 
 # Parts
 PRODUCT_PACKAGES += \
