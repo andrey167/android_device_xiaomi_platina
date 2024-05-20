@@ -300,10 +300,6 @@ PRODUCT_PACKAGES += \
     AvoidAppsInCutoutOverlay \
     NoCutoutOverlay
 
-# Parts
-PRODUCT_PACKAGES += \
-    XiaomiParts
-
 # Perfd (dummy)
 PRODUCT_PACKAGES += \
     libqti-perfd-client
