@@ -1,36 +1,11 @@
-# BPF
-ro.kernel.ebpf.supported=true
-
-# Blur
-persist.sysui.disableBlur=true
-
-# Charger
-ro.charger.disable_init_blank=true
-ro.charger.enable_suspend=true
-
 # Cutout
 ro.support_hide_display_cutout=true
 
 # FUSE passthrough
 persist.sys.fuse.passthrough.enable=true
 
-# Gboard
-ro.com.google.ime.kb_pad_port_b=1
-
 # IMS
 ro.telephony.block_binder_thread_on_incoming_calls=false
 
-# LMKD options
-ro.config.low_ram=false
-ro.lmk.log_stats=false
-ro.lmk.use_psi=false
-
 # Phantom process monitoring
 sys.fflag.override.settings_enable_monitor_phantom_procs=false
-
-# Rendering
-renderthread.skia.reduceopstasksplitting=true
-debug.hwui.skia_atrace_enabled=false
-
-# Shutdown
-ro.build.shutdown_timeout=2
