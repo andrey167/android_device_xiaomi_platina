@@ -76,6 +76,7 @@ TARGET_BOOTANIMATION_HALF_RES := true
 
 # Camera
 PRODUCT_PACKAGES += \
+    camera.sdm660 \
     libMegviiFacepp-0.5.2 \
     libmegface \
     Aperture
@@ -453,9 +454,6 @@ PRODUCT_PACKAGES += \
     android.hardware.vibrator@1.0-service
 
 # VNDK
-PRODUCT_COPY_FILES += \
-    prebuilts/vndk/v29/arm/arch-arm-armv7-a-neon/shared/vndk-core/libpiex.so:$(TARGET_COPY_OUT_VENDOR)/lib/libpiex-v29.so
-
 PRODUCT_EXTRA_VNDK_VERSIONS := 30
 
 # Wifi

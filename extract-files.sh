@@ -91,9 +91,6 @@ function blob_fixup() {
         system_ext/lib64/libdpmframework.so)
             grep -q "libcutils_shim.so" "${2}" || "${PATCHELF}" --add-needed "libcutils_shim.so" "${2}"
             ;;
-        vendor/lib/libMiCameraHal.so)
-            "${PATCHELF}" --add-needed "libpiex-v29.so" "${2}"
-            ;;
     esac
 }
 
