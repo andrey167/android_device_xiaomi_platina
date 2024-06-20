@@ -77,7 +77,7 @@ vendor.audio.adm.buffering.ms=6
 
 # Audio fluence
 persist.vendor.audio.fluence.speaker=true
-persist.vendor.audio.fluence.voicecall=true
+persist.vendor.audio.fluence.voicecall=false
 persist.vendor.audio.fluence.voicerec=false
 ro.vendor.audio.sdk.fluencetype=fluence
 vendor.audio.feature.fluence.enable=true
