@@ -857,12 +857,8 @@ vendor/lib64/hw/vulkan.adreno.so|f0cf8bccfcfd0473a2c0322b1274dc4d752f2abb
 
 # Graphics firmware
 vendor/firmware/a512_zap.b00
-vendor/firmware/a512_zap.b01
 vendor/firmware/a512_zap.b02
-vendor/firmware/a512_zap.elf
-vendor/firmware/a512_zap.mdt
 vendor/firmware/a530_gpmu.fw2
-vendor/firmware/a530_pfp.fw
 vendor/firmware/a530_pm4.fw
 vendor/firmware/a530v1_pfp.fw
 vendor/firmware/a530v1_pm4.fw
@@ -870,6 +866,12 @@ vendor/firmware/a530v2_seq.fw2
 vendor/firmware/a530v3_gpmu.fw2
 vendor/firmware/a530v3_seq.fw2
 vendor/firmware/a540_gpmu.fw2
+
+# Graphics firmware - from lavender QKQ1.190910.002 V12.5.7.0.QFGCNXM
+vendor/firmware/a512_zap.b01|464ebf5699e2b1d190f2bcb6ce179fa05a16c863
+vendor/firmware/a512_zap.elf|e5fbc85d19203f38975f421c2c2a0fde9c98109e
+vendor/firmware/a512_zap.mdt|18647b5f31c016ddbb1dd2b345f179875df0acc2
+vendor/firmware/a530_pfp.fw|c19e1905c15622d7bb02409e6748959bceda9b08
 
 # IRQ Balance - from jasmine
 vendor/bin/msm_irqbalance|e917104fbd26c844d27ffb2b7ec4f665fdfb8b78
