@@ -6,13 +6,9 @@ audio.offload.min.duration.secs=30
 audio.offload.video=true
 audio.sys.noisy.broadcast.delay=600
 audio.sys.offload.pstimeout.secs=3
-persist.vendor.audio.fluence.speaker=true
-persist.vendor.audio.fluence.voicecall=true
-persist.vendor.audio.fluence.voicerec=true
 persist.vendor.audio.hifi.int_codec=true
 persist.vendor.audio.ras.enabled=false
 ro.af.client_heap_size_kbyte=7168
-ro.vendor.audio.sdk.fluencetype=fluence
 ro.vendor.audio.sdk.ssr=false
 vendor.audio_hal.period_size=240
 vendor.audio.dolby.ds2.enabled=false
@@ -52,7 +48,6 @@ vendor.audio.feature.ext_hw_plugin.enable=false
 vendor.audio.feature.external_dsp.enable=false
 vendor.audio.feature.external_speaker_tfa.enable=false
 vendor.audio.feature.external_speaker.enable=false
-vendor.audio.feature.fluence.enable=true
 vendor.audio.feature.fm.enable=true
 vendor.audio.feature.hdmi_edid.enable=true
 vendor.audio.feature.hdmi_passthrough.enable=true
@@ -79,6 +74,13 @@ vendor.audio.feature.wsa.enable=false
 ro.config.media_vol_steps=30
 ro.config.vc_call_vol_steps=11
 vendor.audio.adm.buffering.ms=6
+
+# Audio fluence
+persist.vendor.audio.fluence.speaker=true
+persist.vendor.audio.fluence.voicecall=true
+persist.vendor.audio.fluence.voicerec=false
+ro.vendor.audio.sdk.fluencetype=fluence
+vendor.audio.feature.fluence.enable=true
 
 # Bluetooth
 bluetooth.device.default_name=MI 8 Lite
