@@ -140,6 +140,10 @@ vendor.display.qdcm.mode_combine=1
 vendor.gralloc.enable_fb_ubwc=1
 debug.sf.layer_caching_active_layer_timeout_ms=1000
 
+
+# Perf
+persist.sys.activity_anim_perf_override=true
+
 # Fastbootd
 ro.fastbootd.available=true
 
