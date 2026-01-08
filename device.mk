@@ -10,6 +10,11 @@ DEVICE_PATH := device/xiaomi/platina
 PRODUCT_COPY_FILES += \
 $(DEVICE_PATH)/configs/lm/AdaptLaunchFeature.xml:$(TARGET_COPY_OUT_VENDOR)/etc/lm/AdaptLaunchFeature.xml \
 
+
+# Dolby
+$(call inherit-product, hardware/dolby/dolby.mk)
+
+
 # ANT+
 PRODUCT_PACKAGES += \
     AntHalService-Soong
