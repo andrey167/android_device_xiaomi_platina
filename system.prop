@@ -1,3 +1,12 @@
+# Arrow Stuff
+# Hardware Description
+ro.ext.model=Mi 8 Lite                                                                
+ro.ext.processor=Snapdragon 660                                                        
+ro.ext.battery=4000                                                                     
+ro.ext.camera.front=24                                                                
+ro.ext.camera.rear=13+5
+persist.sys.brightness.low.gamma=true
+
 # Bluetooth
 vendor.bluetooth.soc=cherokee
 
