@@ -108,21 +108,9 @@ persist.vendor.imx376_sunny.low.lux=290
 vendor.video.disable.ubwc=1
 vidc.enc.dcvs.extra-buff-count=2
 
-# Dex2oat
-dalvik.vm.dex2oat-filter=speed
-dalvik.vm.dex2oat-threads=8
-dalvik.vm.dex2oat64.enabled=true
-dalvik.vm.image-dex2oat-filter=speed
-dalvik.vm.image-dex2oat-threads=8
-pm.dexopt.boot=verify
-pm.dexopt.first-boot=verify
-pm.dexopt.install=speed-profile
-pm.dexopt.shared=quicken
 
 # Display
 debug.hwui.renderer=opengl
-debug.hwui.target_cpu_time_percent=20
-debug.hwui.use_hint_manager=true
 debug.mdpcomp.logs=0
 debug.renderengine.backend=skiaglthreaded
 debug.sf.auto_latch_unsignaled=0
