@@ -12,7 +12,7 @@ $(DEVICE_PATH)/configs/lm/AdaptLaunchFeature.xml:$(TARGET_COPY_OUT_VENDOR)/etc/l
 
 
 # Dolby
-$(call inherit-product, hardware/dolby/dolby.mk)
+$(call inherit-product, vendor/lunaris/dolby/dolby.mk)
 
 
 # ANT+
