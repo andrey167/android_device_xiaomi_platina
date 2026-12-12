@@ -1,6 +1,9 @@
 # Cutout
 ro.support_hide_display_cutout=true
 
+# Blur
+ro.surface_flinger.supports_background_blur=1
+
 # FUSE passthrough
 persist.sys.fuse.passthrough.enable=true
 
